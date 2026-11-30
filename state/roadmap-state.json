@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-23T07:00:00+01:00",
+ "last_run": "2026-11-30T07:00:00+01:00",
  "items": {
   "561025": {
    "title": "SharePoint: Power Automate trigger and action for forms in SharePoint",
@@ -152,7 +152,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-07-10T21:58:35.1674832Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -168,7 +168,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-07-20T22:37:15.9046041Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -296,7 +296,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-30T23:31:03.3895855Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -328,7 +328,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-02T22:56:59.2759925Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -392,7 +392,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-09T22:04:35.4607568Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -588,7 +588,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-25T22:37:50.9407981Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -703,7 +703,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-17T23:00:45.5172554Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -719,7 +719,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-06T22:56:31.0532139Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -736,7 +736,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-21T23:04:49.2517543Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -784,7 +784,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-24T22:58:55.6218549Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -800,7 +800,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-23T22:59:12.1882776Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -816,7 +816,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-30T23:31:03.3895855Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -832,7 +832,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-23T22:59:12.1882776Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -848,7 +848,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-23T22:59:12.1882776Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -864,7 +864,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-23T22:59:12.1882776Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -880,7 +880,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-24T22:58:55.6218549Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -896,7 +896,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-24T22:58:55.6218549Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -912,7 +912,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-25T22:37:50.9407981Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -928,7 +928,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-24T22:58:55.6218549Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -944,7 +944,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-09-24T22:58:55.6218549Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -960,7 +960,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-02T22:01:21.5170479Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -994,7 +994,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-27T23:05:02.1939363Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1055,14 +1055,14 @@
    "products": [
     "Power Apps"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": "2026-09",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-10-12T23:01:05.1232604Z",
-   "badge": "OVERDUE",
+   "modified": "2026-11-26T00:16:54.7494873Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1080,7 +1080,7 @@
     "GCC High"
    ],
    "modified": "2026-10-13T23:01:05.8995658Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1182,7 +1182,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-01T23:00:07.0386131Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1257,7 +1257,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-11T00:53:34.0269162Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1276,7 +1276,7 @@
     "DoD"
    ],
    "modified": "2026-10-06T22:56:31.0532139Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1294,7 +1294,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-11T00:53:34.0269162Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1412,7 +1412,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-19T23:15:15.888166Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1543,7 +1543,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-04T00:02:09.0247841Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
   },
@@ -1577,7 +1577,7 @@
     "GCC High"
    ],
    "modified": "2026-10-21T23:02:10.3273945Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
   },
@@ -1595,7 +1595,7 @@
     "GCC High"
    ],
    "modified": "2026-10-23T21:59:27.9147925Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
   },
@@ -1613,7 +1613,7 @@
     "GCC High"
    ],
    "modified": "2026-10-21T23:02:10.3273945Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
   },
@@ -1677,7 +1677,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-14T22:53:09.261502Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1694,7 +1694,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-16T17:39:50.7249877Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1742,7 +1742,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-19T00:53:06.9967576Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1774,7 +1774,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-16T19:08:35.4159961Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1790,7 +1790,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-16T19:08:36.7930778Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2422,7 +2422,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-16T19:10:11.2033031Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2472,7 +2472,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-20T23:00:34.0277046Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2489,7 +2489,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-20T23:00:34.0277046Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2506,7 +2506,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T22:58:40.9391102Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2523,7 +2523,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T22:58:40.9391102Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2572,7 +2572,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:45.3352706Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2736,7 +2736,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:32.3170036Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2752,7 +2752,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:34.6911276Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2768,7 +2768,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:35.7529424Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2784,7 +2784,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:48.479416Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2801,7 +2801,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:38.7324115Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2818,7 +2818,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:47.7886067Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2835,7 +2835,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:41.2308449Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2851,7 +2851,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-22T23:45:42.6960396Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2967,7 +2967,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-27T23:05:02.1939363Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -2983,7 +2983,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-11T00:56:01.1053638Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -3000,7 +3000,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-27T23:05:02.1939363Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -3050,7 +3050,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-10-23T21:59:27.9147925Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -3139,7 +3139,7 @@
     "DoD"
    ],
    "modified": "2026-10-23T22:46:07.01647Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -3321,7 +3321,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-17T18:36:41.9675735Z",
-   "badge": "OVERDUE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
   },
@@ -3356,6 +3356,39 @@
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
+  },
+  "579965": {
+   "title": "Dynamics 365 Field Service: Custom tooltips and templates on schedule board aggregate views",
+   "products": [
+    "Dynamics 365 Field Service"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2027-04",
+   "previewAvailabilityDate": null,
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC"
+   ],
+   "modified": "2026-11-25T00:10:31.2044111Z",
+   "badge": "BLUE",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
+  },
+  "579966": {
+   "title": "Dynamics 365 Field Service: Plan further ahead with 180-day hourly schedule board view",
+   "products": [
+    "Dynamics 365 Field Service"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2027-04",
+   "previewAvailabilityDate": null,
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)"
+   ],
+   "modified": "2026-11-25T00:10:31.2044111Z",
+   "badge": "BLUE",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
   },
   "579968": {
    "title": "Microsoft Copilot Studio: PPAC Reporting API",
@@ -3695,6 +3728,73 @@
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
+  },
+  "581777": {
+   "title": "Microsoft Power Platform governance and administration: Unify finance and operations system administrator user and role management in Power Platform admin center",
+   "products": [
+    "Microsoft Power Platform governance and administration",
+    "Dynamics 365 Finance and Operations cross-app"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2027-01",
+   "previewAvailabilityDate": null,
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)"
+   ],
+   "modified": "2026-11-25T00:10:31.2044111Z",
+   "badge": "YELLOW",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
+  },
+  "581790": {
+   "title": "Dynamics 365 Sales: Customize how Recommended Actions are prioritized with custom instructions",
+   "products": [
+    "Dynamics 365 Sales"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2026-12",
+   "previewAvailabilityDate": null,
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)"
+   ],
+   "modified": "2026-11-24T00:13:11.5474264Z",
+   "badge": "YELLOW",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
+  },
+  "581895": {
+   "title": "Microsoft Power Platform governance and administration: Create and manage Filter-based Security filters in Power Platform Maker portal",
+   "products": [
+    "Microsoft Power Platform governance and administration"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2027-03",
+   "previewAvailabilityDate": "2026-12",
+   "cloudInstances": [
+    "GCC",
+    "GCC High",
+    "DoD"
+   ],
+   "modified": "2026-11-26T00:16:54.7494873Z",
+   "badge": "NOTMINE",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
+  },
+  "581967": {
+   "title": "Dynamics 365 Customer Insights - Journeys: Stop tracking email opens without disabling other tracking",
+   "products": [
+    "Dynamics 365 Customer Insights - Journeys"
+   ],
+   "status": "In development",
+   "generalAvailabilityDate": "2027-02",
+   "previewAvailabilityDate": null,
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)"
+   ],
+   "modified": "2026-11-24T00:13:11.5474264Z",
+   "badge": "YELLOW",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
   },
   "581987": {
    "title": "Trigger quality evaluations when a support case is resolved",
