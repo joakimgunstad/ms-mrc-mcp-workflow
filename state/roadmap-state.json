@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T07:00:00+01:00",
+ "last_run": "2026-12-14T08:19:39+01:00",
  "items": {
   "561025": {
    "title": "SharePoint: Power Automate trigger and action for forms in SharePoint",
@@ -84,40 +84,6 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-07-07T23:01:01.6729014Z",
-   "badge": "OVERDUE",
-   "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
-  },
-  "566873": {
-   "title": "Microsoft Copilot Studio: Enforce safe sharing by detecting credential oversharing",
-   "products": [
-    "Microsoft Copilot (Microsoft 365)",
-    "Microsoft Copilot Studio"
-   ],
-   "status": "In development",
-   "generalAvailabilityDate": "2026-09",
-   "previewAvailabilityDate": "2026-07",
-   "cloudInstances": [
-    "Worldwide (Standard Multi-Tenant)"
-   ],
-   "modified": "2026-07-01T23:03:18.2442931Z",
-   "badge": "OVERDUE",
-   "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
-  },
-  "566997": {
-   "title": "Microsoft Copilot Studio: Block the use of maker-provided credentials for authentication",
-   "products": [
-    "Microsoft Copilot (Microsoft 365)",
-    "Microsoft Copilot Studio"
-   ],
-   "status": "In development",
-   "generalAvailabilityDate": "2026-08",
-   "previewAvailabilityDate": "2025-09",
-   "cloudInstances": [
-    "Worldwide (Standard Multi-Tenant)"
-   ],
-   "modified": "2026-07-02T23:12:48.2177075Z",
    "badge": "OVERDUE",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -401,14 +367,14 @@
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -417,112 +383,112 @@
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570857": {
    "title": "Dynamics 365 Field Service: Track costs for non-billable field work",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570858": {
    "title": "Dynamics 365 Field Service: Support multiple warehouse assignments for field technicians",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570859": {
    "title": "Dynamics 365 Field Service: Enhanced visibility into work order financial performance",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570860": {
    "title": "Dynamics 365 Field Service: Automatically complete Project Tasks when field work is finished",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570861": {
    "title": "Dynamics 365 Field Service: Choose how work order services flow into project financials",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570862": {
    "title": "Dynamics 365 Field Service: Support multiple payers across Work Order lines",
    "products": [
     "Dynamics 365 Field Service"
    ],
-   "status": "In development",
+   "status": "Launched",
    "generalAvailabilityDate": "2026-11",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-12-04T00:17:04.1888408Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "570863": {
    "title": "Dynamics 365 Field Service: Book Work Orders with Multiple Requirements",
@@ -783,7 +749,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-24T22:58:55.6218549Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -799,7 +765,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-23T22:59:12.1882776Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -815,7 +781,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-30T23:31:03.3895855Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -831,7 +797,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-23T22:59:12.1882776Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -847,7 +813,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-23T22:59:12.1882776Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -863,7 +829,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-23T22:59:12.1882776Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -879,7 +845,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-24T22:58:55.6218549Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -895,7 +861,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-24T22:58:55.6218549Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -911,7 +877,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-25T22:37:50.9407981Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -927,7 +893,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-24T22:58:55.6218549Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -943,7 +909,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-09-24T22:58:55.6218549Z",
+   "modified": "2026-12-08T00:18:46.9113143Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -1072,17 +1038,17 @@
     "Power Apps"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-11",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": "2026-09",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "GCC High"
    ],
-   "modified": "2026-10-13T23:01:05.8995658Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-11T23:02:19.0892624Z",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "not stated"
+   "feature_scope": "admin/maker must enable"
   },
   "573239": {
    "title": "Dynamics 365 Field Service: Preserve actual booking End Time when completion is recorded later",
@@ -1240,6 +1206,24 @@
    ],
    "modified": "2026-10-15T22:47:30.2267672Z",
    "badge": "OVERDUE",
+   "region_note": "Worldwide cloud, region not stated",
+   "feature_scope": "not stated"
+  },
+  "573289": {
+   "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
+   "products": [
+    "Microsoft Copilot (Microsoft 365)",
+    "Microsoft Dataverse",
+    "Work IQ"
+   ],
+   "status": "Launched",
+   "generalAvailabilityDate": "2026-11",
+   "previewAvailabilityDate": "2026-09",
+   "cloudInstances": [
+    "Worldwide (Standard Multi-Tenant)"
+   ],
+   "modified": "2026-12-08T00:18:46.9113143Z",
+   "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -1520,16 +1504,16 @@
     "Power Apps"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-12",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": null,
    "cloudInstances": [
     "GCC",
     "GCC High"
    ],
-   "modified": "2026-11-19T23:44:17.4018308Z",
+   "modified": "2026-12-11T23:02:19.0892624Z",
    "badge": "NOTMINE",
-   "region_note": "GCC/GCC High only",
-   "feature_scope": "enabled by admins or makers"
+   "region_note": "Government clouds only",
+   "feature_scope": "admin/maker must enable"
   },
   "576280": {
    "title": "Power Apps: Form fill assistance using Microsoft 365 files in model-driven apps",
@@ -1569,14 +1553,14 @@
     "Power Apps"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-12",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": "2026-09",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "GCC High"
    ],
-   "modified": "2026-10-21T23:02:10.3273945Z",
+   "modified": "2026-12-11T23:02:19.0892624Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
@@ -1587,14 +1571,14 @@
     "Power Apps"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-12",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": "2026-09",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "GCC High"
    ],
-   "modified": "2026-10-23T21:59:27.9147925Z",
+   "modified": "2026-12-11T23:02:19.0892624Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
@@ -1605,14 +1589,14 @@
     "Power Apps"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-12",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": "2026-10",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)",
     "GCC",
     "GCC High"
    ],
-   "modified": "2026-10-21T23:02:10.3273945Z",
+   "modified": "2026-12-11T23:02:19.0892624Z",
    "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "admin/maker must enable"
@@ -2260,7 +2244,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-10-16T19:09:47.829974Z",
+   "modified": "2026-12-09T00:44:05.5718634Z",
    "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
@@ -2805,23 +2789,6 @@
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
-  "577814": {
-   "title": "Dynamics 365 Customer Insights - Data: Agents and Copilot - Increase AI accuracy by grounding agents in customer insights",
-   "products": [
-    "Microsoft Copilot (Microsoft 365)",
-    "Dynamics 365 Customer Insights - Data"
-   ],
-   "status": "Cancelled",
-   "generalAvailabilityDate": "2026-11",
-   "previewAvailabilityDate": "2026-06",
-   "cloudInstances": [
-    "Worldwide (Standard Multi-Tenant)"
-   ],
-   "modified": "2026-12-04T23:18:53.5062178Z",
-   "badge": "CANCELLED",
-   "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "auto-enabled"
-  },
   "577815": {
    "title": "Microsoft Dataverse: Enable AI powered business workflows in Work IQ with Dataverse - Build Dataverse solutions with coding agents using Dataverse skills",
    "products": [
@@ -3044,13 +3011,13 @@
     "Power Pages"
    ],
    "status": "In development",
-   "generalAvailabilityDate": "2026-11",
+   "generalAvailabilityDate": "2027-01",
    "previewAvailabilityDate": "2026-10",
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-10-23T21:59:27.9147925Z",
-   "badge": "OVERDUE",
+   "modified": "2026-12-11T23:02:19.0892624Z",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "not stated"
   },
@@ -3172,7 +3139,7 @@
    ],
    "modified": "2026-10-23T22:46:10.4072Z",
    "badge": "NOTMINE",
-   "region_note": "Gov clouds only (GCC)",
+   "region_note": "Government clouds only",
    "feature_scope": "not stated"
   },
   "578075": {
@@ -3269,7 +3236,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-11-17T18:36:41.9675735Z",
+   "modified": "2026-12-09T00:12:07.650807Z",
    "badge": "BLUE",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
@@ -3906,7 +3873,7 @@
     "Worldwide (Standard Multi-Tenant)"
    ],
    "modified": "2026-11-30T23:56:15.5336886Z",
-   "badge": "NOTMINE",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud; initially US region only",
    "feature_scope": "not stated"
   },
@@ -3957,7 +3924,7 @@
    ],
    "modified": "2026-11-26T00:16:54.7494873Z",
    "badge": "NOTMINE",
-   "region_note": "Worldwide cloud, region not stated",
+   "region_note": "Government clouds only",
    "feature_scope": "not stated"
   },
   "581967": {
@@ -3977,7 +3944,7 @@
    "feature_scope": "not stated"
   },
   "581987": {
-   "title": "Trigger quality evaluations when a support case is resolved",
+   "title": "Dynamics 365 Customer Service: Trigger quality evaluations when a support case is resolved",
    "products": [
     "Dynamics 365 Customer Service"
    ],
@@ -3987,7 +3954,7 @@
    "cloudInstances": [
     "Worldwide (Standard Multi-Tenant)"
    ],
-   "modified": "2026-11-21T02:55:45.3917086Z",
+   "modified": "2026-12-07T17:07:24.5316911Z",
    "badge": "GREEN",
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
@@ -4009,22 +3976,24 @@
    "region_note": "Worldwide cloud, region not stated",
    "feature_scope": "auto-enabled/not stated"
   },
-  "581993": {
-   "title": "Sampling bulk records for quality evaluation equally by representatives",
+  "582056": {
+   "title": " Power Automate: Power Automate for desktop: Invoke computer use action in public preview",
    "products": [
-    "Dynamics 365 Contact Center",
-    "Dynamics 365 Customer Service"
+    "Power Automate"
    ],
-   "status": "Launched",
-   "generalAvailabilityDate": "2026-09",
-   "previewAvailabilityDate": null,
+   "status": "In development",
+   "generalAvailabilityDate": "2027-04",
+   "previewAvailabilityDate": "2027-01",
    "cloudInstances": [
-    "Worldwide (Standard Multi-Tenant)"
+    "Worldwide (Standard Multi-Tenant)",
+    "GCC",
+    "GCC High",
+    "DoD"
    ],
-   "modified": "2026-11-21T02:54:56.8633081Z",
-   "badge": "GREEN",
+   "modified": "2026-12-11T00:04:00.0524474Z",
+   "badge": "YELLOW",
    "region_note": "Worldwide cloud, region not stated",
-   "feature_scope": "auto-enabled/not stated"
+   "feature_scope": "not stated"
   },
   "582057": {
    "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows",
